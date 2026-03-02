@@ -1,0 +1,24 @@
+{
+  "name": "ai_test",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "nuxt": "3.8.2",
+    "vue": "3.3.11",
+    "vue-router": "4.2.5"
+  },
+  "devDependencies": {
+    "lucide-vue-next": "0.339.0",
+    "pinia": "2.1.7",
+    "@pinia/nuxt": "0.5.0",
+    "@nuxtjs/tailwindcss": "6.10.0",
+    "@nuxtjs/google-fonts": "3.1.3"
+  }
+}
